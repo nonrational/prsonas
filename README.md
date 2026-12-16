@@ -2,6 +2,8 @@
 
 The product (**prsonas** / PR Persona Extractor) ingests review-comment threads from a public GitHub repo, lets you keyboard-triage them as good/bad, and asks Claude to distill the "good" set into a code-review steering doc. 
 
+<img width="2528" height="1671" alt="image" src="https://github.com/user-attachments/assets/cf28d365-3cba-4e8c-b190-314b52ec87d4" />
+
 ## Problem
 
 Generic AI code reviewers behave like strict linters. They catch syntax and broad best-practice violations, but they miss the tribal knowledge that makes a team's reviews valuable — domain logic, product philosophy, idiomatic patterns, "the way we do things here." That knowledge lives in years of PR review comments and nowhere else.
